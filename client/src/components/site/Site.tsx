@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import {
   ArrowUpLeft,
   ArrowLeft,
@@ -52,6 +52,7 @@ export function Brand({ footer = false }: { footer?: boolean }) {
 export function Header() {
   const { locale, t, path } = useI18n();
   const [open, setOpen] = useState(false);
+  useEffect(() => setOpen(false), [window.location.pathname]);
   const links = [
     ["", t.home],
     ["products", t.products],
@@ -94,10 +95,6 @@ export function Header() {
           <div className="language">
             <a
               href={`/fa/${path}${window.location.search}`}
-              onClick={e => {
-                e.preventDefault();
-                window.location.assign(`/fa/${path}${window.location.search}`);
-              }}
               lang="fa"
               className={locale === "fa" ? "selected" : ""}
             >
@@ -106,10 +103,6 @@ export function Header() {
             <span>/</span>
             <a
               href={`/ar/${path}${window.location.search}`}
-              onClick={e => {
-                e.preventDefault();
-                window.location.assign(`/ar/${path}${window.location.search}`);
-              }}
               lang="ar"
               className={locale === "ar" ? "selected" : ""}
             >
@@ -428,24 +421,12 @@ export function Footer() {
             <Globe2 size={15} />
             <a
               href={`/fa/${window.location.pathname.split("/").slice(2).join("/")}${window.location.search}`}
-              onClick={e => {
-                e.preventDefault();
-                window.location.assign(
-                  `/fa/${window.location.pathname.split("/").slice(2).join("/")}${window.location.search}`
-                );
-              }}
             >
               فارسی
             </a>
             <span>/</span>
             <a
               href={`/ar/${window.location.pathname.split("/").slice(2).join("/")}${window.location.search}`}
-              onClick={e => {
-                e.preventDefault();
-                window.location.assign(
-                  `/ar/${window.location.pathname.split("/").slice(2).join("/")}${window.location.search}`
-                );
-              }}
             >
               العربية
             </a>
