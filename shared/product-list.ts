@@ -40,7 +40,7 @@ export const suppliedParts: SuppliedPart[] = [
   // Hammers (12)
   {
     name: { fa: "چکش HS10", ar: "مطرقة HS10" },
-    type: "5",
+    type: "3",
     grades: [],
     model: "HS10",
     structure: pending,
@@ -48,7 +48,7 @@ export const suppliedParts: SuppliedPart[] = [
   },
   {
     name: { fa: "چکش HS11", ar: "مطرقة HS11" },
-    type: "5",
+    type: "3",
     grades: [],
     model: "HS11",
     structure: pending,
@@ -56,7 +56,7 @@ export const suppliedParts: SuppliedPart[] = [
   },
   {
     name: { fa: "چکش HS14", ar: "مطرقة HS14" },
-    type: "5",
+    type: "3",
     grades: [],
     model: "HS14",
     structure: pending,
@@ -64,7 +64,7 @@ export const suppliedParts: SuppliedPart[] = [
   },
   {
     name: { fa: "چکش 120", ar: "مطرقة 120" },
-    type: "5",
+    type: "3",
     grades: [],
     model: "120",
     structure: pending,
@@ -72,7 +72,7 @@ export const suppliedParts: SuppliedPart[] = [
   },
   {
     name: { fa: "چکش 180", ar: "مطرقة 180" },
-    type: "5",
+    type: "3",
     grades: [],
     model: "180",
     structure: pending,
@@ -80,7 +80,7 @@ export const suppliedParts: SuppliedPart[] = [
   },
   {
     name: { fa: "چکش HS7", ar: "مطرقة HS7" },
-    type: "5",
+    type: "3",
     grades: [],
     model: "HS7",
     structure: pending,
@@ -88,7 +88,7 @@ export const suppliedParts: SuppliedPart[] = [
   },
   {
     name: { fa: "چکش HS10 210KG", ar: "مطرقة HS10 210KG" },
-    type: "5",
+    type: "3",
     grades: [],
     model: "HS10",
     structure: pending,
@@ -158,7 +158,7 @@ export const suppliedParts: SuppliedPart[] = [
   // Hazmak (1)
   {
     name: { fa: "هازماک", ar: "هازماك" },
-    type: "1",
+    type: "3",
     grades: [],
     model: null,
     structure: pending,
@@ -167,7 +167,7 @@ export const suppliedParts: SuppliedPart[] = [
   // Flanges (5)
   {
     name: { fa: "فلنج ۹ پیچ روتر V8", ar: "فلنجة دوّار V8 بتسعة مسامير" },
-    type: "1",
+    type: "2",
     grades: [],
     model: "V8",
     structure: {
@@ -178,7 +178,7 @@ export const suppliedParts: SuppliedPart[] = [
   },
   {
     name: { fa: "فلنج بارریز V10", ar: "فلنجة تغذية V10" },
-    type: "1",
+    type: "2",
     grades: [],
     model: "V10",
     structure: { fa: "بارریز؛ مدل V10.", ar: "للتغذية؛ الطراز V10." },
@@ -186,7 +186,7 @@ export const suppliedParts: SuppliedPart[] = [
   },
   {
     name: { fa: "فلنج روی روتر V10", ar: "فلنجة أعلى الدوّار V10" },
-    type: "1",
+    type: "2",
     grades: [],
     model: "V10",
     structure: { fa: "روی روتر؛ مدل V10.", ar: "أعلى الدوّار؛ الطراز V10." },
@@ -194,7 +194,7 @@ export const suppliedParts: SuppliedPart[] = [
   },
   {
     name: { fa: "فلنج بارریز V8", ar: "فلنجة تغذية V8" },
-    type: "1",
+    type: "2",
     grades: [],
     model: "V8",
     structure: { fa: "بارریز؛ مدل V8.", ar: "للتغذية؛ الطراز V8." },
@@ -202,7 +202,7 @@ export const suppliedParts: SuppliedPart[] = [
   },
   {
     name: { fa: "فلنج روی روتر V8", ar: "فلنجة أعلى الدوّار V8" },
-    type: "1",
+    type: "2",
     grades: [],
     model: "V8",
     structure: { fa: "روی روتر؛ مدل V8.", ar: "أعلى الدوّار؛ الطراز V8." },
@@ -261,7 +261,7 @@ export const suppliedParts: SuppliedPart[] = [
   // Linings (16)
   {
     name: { fa: "لاینینگ روی سندان HS10", ar: "بطانة فوق السندان HS10" },
-    type: "3",
+    type: "4",
     grades: [],
     model: "HS10",
     structure: { fa: "روی سندان؛ مدل HS10.", ar: "فوق السندان؛ الطراز HS10." },
@@ -272,7 +272,7 @@ export const suppliedParts: SuppliedPart[] = [
       fa: "لاینینگ روی سندان HS10 ماشین رول",
       ar: "بطانة فوق السندان HS10، لآلة رول",
     },
-    type: "3",
+    type: "4",
     grades: [],
     model: "HS10",
     structure: {
@@ -286,7 +286,7 @@ export const suppliedParts: SuppliedPart[] = [
       fa: "لاینینگ روی سندان HS10 سنگین",
       ar: "بطانة فوق السندان HS10، ثقيلة",
     },
-    type: "3",
+    type: "4",
     grades: [],
     model: "HS10",
     structure: {
@@ -297,7 +297,7 @@ export const suppliedParts: SuppliedPart[] = [
   },
   {
     name: { fa: "لاینینگ V10 راست", ar: "بطانة V10 يمين" },
-    type: "3",
+    type: "2",
     grades: [],
     model: "V10",
     structure: { fa: "راست؛ مدل V10.", ar: "يمين؛ الطراز V10." },
@@ -305,7 +305,7 @@ export const suppliedParts: SuppliedPart[] = [
   },
   {
     name: { fa: "لاینینگ V10 چپ", ar: "بطانة V10 يسار" },
-    type: "3",
+    type: "2",
     grades: [],
     model: "V10",
     structure: { fa: "چپ؛ مدل V10.", ar: "يسار؛ الطراز V10." },
@@ -313,7 +313,7 @@ export const suppliedParts: SuppliedPart[] = [
   },
   {
     name: { fa: "لاینینگ V8 راست", ar: "بطانة V8 يمين" },
-    type: "3",
+    type: "2",
     grades: [],
     model: "V8",
     structure: { fa: "راست؛ مدل V8.", ar: "يمين؛ الطراز V8." },
@@ -321,7 +321,7 @@ export const suppliedParts: SuppliedPart[] = [
   },
   {
     name: { fa: "لاینینگ V8 چپ", ar: "بطانة V8 يسار" },
-    type: "3",
+    type: "2",
     grades: [],
     model: "V8",
     structure: { fa: "چپ؛ مدل V8.", ar: "يسار؛ الطراز V8." },
@@ -329,7 +329,7 @@ export const suppliedParts: SuppliedPart[] = [
   },
   {
     name: { fa: "لاینینگ عبادی راست", ar: "بطانة عبادي يمين" },
-    type: "3",
+    type: "2",
     grades: [],
     model: null,
     structure: { fa: "طرح عبادی؛ سمت راست.", ar: "تصميم عبادي؛ الجهة اليمنى." },
@@ -337,7 +337,7 @@ export const suppliedParts: SuppliedPart[] = [
   },
   {
     name: { fa: "لاینینگ عبادی چپ", ar: "بطانة عبادي چپ" },
-    type: "3",
+    type: "2",
     grades: [],
     model: null,
     structure: { fa: "طرح عبادی؛ سمت چپ.", ar: "تصميم عبادي؛ الجهة اليسرى." },
@@ -345,7 +345,7 @@ export const suppliedParts: SuppliedPart[] = [
   },
   {
     name: { fa: "لاینینگ ۱۰۴", ar: "بطانة 104" },
-    type: "3",
+    type: "2",
     grades: [],
     model: "104",
     structure: pending,
@@ -353,7 +353,7 @@ export const suppliedParts: SuppliedPart[] = [
   },
   {
     name: { fa: "لاینینگ ۱۰۳", ar: "بطانة 103" },
-    type: "3",
+    type: "2",
     grades: [],
     model: "103",
     structure: pending,
@@ -361,7 +361,7 @@ export const suppliedParts: SuppliedPart[] = [
   },
   {
     name: { fa: "لاینینگ ۴ سوراخ", ar: "بطانة بأربعة ثقوب" },
-    type: "3",
+    type: "2",
     grades: [],
     model: null,
     structure: {
@@ -372,7 +372,7 @@ export const suppliedParts: SuppliedPart[] = [
   },
   {
     name: { fa: "لاینینگ ۲ سوراخ", ar: "بطانة بثقبين" },
-    type: "3",
+    type: "2",
     grades: [],
     model: null,
     structure: {
@@ -383,7 +383,7 @@ export const suppliedParts: SuppliedPart[] = [
   },
   {
     name: { fa: "لاینینگ هلالی تخت", ar: "بطانة هلالية مسطحة" },
-    type: "3",
+    type: "2",
     grades: [],
     model: null,
     structure: { fa: "هلالی؛ تخت.", ar: "هلالية؛ مسطحة." },
@@ -391,7 +391,7 @@ export const suppliedParts: SuppliedPart[] = [
   },
   {
     name: { fa: "لاینینگ ۱۶×۳۰ شش‌پر", ar: "بطانة 16×30 سداسية الفصوص" },
-    type: "3",
+    type: "2",
     grades: [],
     model: null,
     structure: {
@@ -402,7 +402,7 @@ export const suppliedParts: SuppliedPart[] = [
   },
   {
     name: { fa: "لاینینگ هلالی", ar: "بطانة هلالية" },
-    type: "3",
+    type: "2",
     grades: [],
     model: null,
     structure: { fa: "هلالی.", ar: "هلالية." },
@@ -410,19 +410,19 @@ export const suppliedParts: SuppliedPart[] = [
   },
   // Other parts (9)
   {
-    name: { fa: "سندان دو سوراخ تپل", ar: "سندان سميك بثقبين" },
-    type: "3",
+    name: { fa: "سندان دو سوراخ تو پر", ar: "سندان مصمت ذو ثقبين" },
+    type: "4",
     grades: [],
     model: null,
     structure: {
-      fa: "دو سوراخ؛ تپل، مطابق عنوان ارسالی.",
-      ar: "ثقبان؛ سميك وفق العنوان المقدّم.",
+      fa: "دو سوراخ؛ تو پر، مطابق عنوان ارسالی.",
+      ar: "ذو ثقبين؛ مصمت وفق العنوان المقدّم.",
     },
     image: "/images/parts.webp",
   },
   {
     name: { fa: "مثلثی", ar: "قطعة مثلثة" },
-    type: "3",
+    type: "4",
     grades: [],
     model: null,
     structure: { fa: "مثلثی.", ar: "مثلثة." },
@@ -430,7 +430,7 @@ export const suppliedParts: SuppliedPart[] = [
   },
   {
     name: { fa: "بغل‌بند هازماک", ar: "قطعة جانبية هازماك" },
-    type: "3",
+    type: "4",
     grades: [],
     model: null,
     structure: { fa: "بغل‌بند هازماک.", ar: "قطعة جانبية هازماك." },
@@ -441,7 +441,7 @@ export const suppliedParts: SuppliedPart[] = [
       fa: "بغل‌بند بندنافی‌دار ۲۰×۲۵",
       ar: "قطعة جانبية ببندنافي‌دار 20×25",
     },
-    type: "3",
+    type: "4",
     grades: [],
     model: null,
     structure: {
@@ -455,7 +455,7 @@ export const suppliedParts: SuppliedPart[] = [
       fa: "بغل‌بند بندنافی‌دار ۲۵×۲۵",
       ar: "قطعة جانبية ببندنافي‌دار 25×25",
     },
-    type: "3",
+    type: "4",
     grades: [],
     model: null,
     structure: {
@@ -466,7 +466,7 @@ export const suppliedParts: SuppliedPart[] = [
   },
   {
     name: { fa: "هلالی بالا، لبه بلند", ar: "قطعة هلالية علوية، حافة مرتفعة" },
-    type: "3",
+    type: "2",
     grades: [],
     model: null,
     structure: {
@@ -477,7 +477,7 @@ export const suppliedParts: SuppliedPart[] = [
   },
   {
     name: { fa: "هلالی پایین، لبه پایین", ar: "قطعة هلالية سفلية، حافة سفلية" },
-    type: "3",
+    type: "2",
     grades: [],
     model: null,
     structure: {
@@ -488,7 +488,7 @@ export const suppliedParts: SuppliedPart[] = [
   },
   {
     name: { fa: "ذوزنقه", ar: "قطعة شبه منحرفة" },
-    type: "3",
+    type: "4",
     grades: [],
     model: null,
     structure: { fa: "ذوزنقه.", ar: "شبه منحرفة." },
@@ -496,7 +496,7 @@ export const suppliedParts: SuppliedPart[] = [
   },
   {
     name: { fa: "لوزی", ar: "قطعة مُعَيَّنة" },
-    type: "3",
+    type: "4",
     grades: [],
     model: null,
     structure: { fa: "لوزی.", ar: "مُعَيَّنة." },
